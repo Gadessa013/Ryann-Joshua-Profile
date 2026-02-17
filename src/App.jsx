@@ -139,7 +139,7 @@ const POETRY_COLLECTION = [
   { title: "Wandering Thoughts", content: "The primal waves gathered\nAt the feet of the shores\nSending painful tremors\nOf remorse and agony\n\nAnd my gaze shifted\nAt the seemingly endless sea\nBroken only by the horizon\nDeceptive, just like your vows\n\nIt was infinite or so i thought\nThe line between the sea and sky;\nSmall, insignificant, yet honed\nSharp enough to severe--\nTwo sentient beings.\n\nAnd i began to wonder\nWhich is colder--\nYour tainted heart or this\nPure cerulean water?" },
   { title: "What We Seek", content: "We persist, tried our best\nSince time immemorial\nTo decipher, to discover,\nThe language of the universe\nThe origin, the shape,\nAnd what lies beyond the material plane\nWe wait, we persevere\nBelieving in the omens of our soul\nHoping, praying\nTo the entities that reside above us.\nWe began to read the stars\nAsk for signs within ephemeral objects\nAnd the Gods watched us merrily\nLaughing, Wondering,\nWhy we choose to seek\nThings that are better left\nas imagination, as a dream\n\nBut we still choose to chase\nRunning, stumbling\nAcross the vast fields of the unknown\nOur curiousity are insatiable\nOur hearts filled with unbounded vigor\nWhat we want, what we need\nIs a little peek in the timeless fabric\nJust enough to calm our lucid desire\nWe are imprisoned, we are caged\nTrapped in the spiral of a grand design\nAnd the Gods may laugh and wonder\nAs they weave the endless cosmos\nAnd they will fail to realize that -\nhumanity feels no hunger\nfor the forbidden fruit\nWhat we want is not the yield itself\nBut the root of the truth." },
   { title: "Wilted Daffodils", content: "Let us all welcome this new season\nOf false promises and treason\nOf wilted hopes and daffodils\nOf pollen spreading across the hills\nAnd as they toss golden showers\nWe pluck and gather the fallen flowers\nFor we are all just a bunch of simple men\nLiving timidly in a burlesque den\nAnd when the tyrants came\nBringing gifts of shame\nWe all lit up with fleeting joy\nShaking hands with their viceroys\nAnd we accept them like doyen whores\nGreeting them with open doors\n\nSince every petals and pennies\nThat touch the floor of worn out alleys\nAre enough to satiate our tied hands\nFor we never really cared for our motherland\nAnd when season ends, they would hide\nTrampling viciously on our week-kneed pride\nThey would build fortresses and castle\nPreparing for another season's battle\nAnd it may be tempting to stand and fight\nStill, it's futile since we never unite\nFor some of us are their myrmidons\nLoyal to the sound of the mocking coins\nBut like puppets dancing to the tune of deceit\nTheir ballad will end in deserving defeat.\n\nCome my brothers, hear my plea\nNow is the time to collect our fee\nLet the charlatans pay the price\nOf controlling the roll of the dice\nAll of them will stand guilty\nOf plucking our hope and sympathy\nAnd we will bury them and their will\nTogether with the wilted daffodils\nLet their graves be the warning to all\nThat all fuhrers can not control their fall\nLet the history itself remember\nOur victory to this hellacious cycle\nFor we are all just a bunch of simple men\nLiving courageously in this burlesque den" },
-  { title: "THE MERMAID", content: "She tried to spread\nHer arms and dreams\nA fragile tail splashed\nBut with reluctant swing\namidst the painful trap\nShe struggled, she mourned\nAnd caught a glimpse\nof her desired throne\n\nHer eyes are searching\nScaling the murky depth\nOf this empty shore\nWhile catching her breath\nA dry screech echoes\nWith demands for freedom\nLost within the shoal\nA salvation may come\n\nFor she's a mermaid\nTrapped in a net\nA pure outlandish being\nToo proud to wait\nShe's a mystic figure\nTired with shallow seas\nReaching for new depths\nElse, existence will cease\n\nShe cried in vain\nEyes devoid with tears\nWhy not allow her -\nDive the deepest seas\nAll she ever wanted\nIs the uncharted blue\nHer weak voice lament\nWishing for life anew." },
+  { title: "THE MERMAID", content: "She tried to spread\nHer arms and dreams\nA fragile tail splashed\nBut with reluctant swing\amidst the painful trap\nShe struggled, she mourned\nAnd caught a glimpse\of her desired throne\n\nHer eyes are searching\nScaling the murky depth\nOf this empty shore\nWhile catching her breath\nA dry screech echoes\nWith demands for freedom\nLost within the shoal\nA salvation may come\n\nFor she's a mermaid\nTrapped in a net\nA pure outlandish being\nToo proud to wait\nShe's a mystic figure\nTired with shallow seas\nReaching for new depths\nElse, existence will cease\n\nShe cried in vain\nEyes devoid with tears\nWhy not allow her -\nDive the deepest seas\nAll she ever wanted\nIs the uncharted blue\nHer weak voice lament\nWishing for life anew." },
   { title: "Irony", content: "She's a myriad of despicable lies hidden well,\nA woman with superficial self-worth\nShe's an egoistic person that dwells in hell,\nYet, that man still loves her.\n\nHe's a mixture of stitches and wounded pride,\nA man with everlasting patience.\nHe's a selfless person riding an ominous tide,\nYet, that woman still supports him.\n\nShe is born from the talons of atrocious lust,\nA child with ever-changing future.\nShe's an abomination with dark tainted past,\nYet, her Mother still adores her.\n\nHe's the embodiment of worldy vices,\nA father without its authority.\nHe's a gambler paying a heavy price,\nYet, his son still idolized him.\n.\n.\n.\nAnd the irony of humanity continues\nSo is the cycle of birth and death\nWe may be deeply flawed in our virtues\nYet, we are perfectly free from debt." },
   { title: "Untitled", content: "\"it's okay\" they said\nHiding their apathy\nBeneath their smile\nAnd reasurring hands.\n\n\"We are here for you\"\nThey said. Doubtless.\nAs if they were given\nPure divine authority.\n\n\"You can rely on us\"\nThey said. Smiling.\nWhile silently sneering\nAt your obliviousness.\n\n\"Your demons aren't real\"\nThey said. Unaware.\nThat their every words\nAre the demon itself.\n\nAnd their gestures\nAnd insensible motions\nTurned your fear\nInto something real.\n\nAnd you weakly smile\nIn utter disbelief\nKnowing that death\nis the easiest escape." }
 ];
@@ -193,10 +193,48 @@ const RANDOM_THOUGHTS_COLLECTION = [
 ];
 
 const PROJECTS_LIST = [
-  { title: "Free Online QR Code Generator", role: "Developer", description: "A free, high-speed tool for generating fully customizable QR codes instantly without sign-ups.", IconComponent: QrCode, previewUrl: "#" },
-  { title: "Technical Documentation Hub", role: "Specialist", description: "A centralized repository for high-impact writing and technical documentation standards using Markdown and React.", IconComponent: FileText, previewUrl: "#" },
-  { title: "Data Synthesis Portal", role: "Research Analyst", description: "Research-led data visualization dashboard focusing on regional demographic trends and predictive modeling.", IconComponent: PieChart, previewUrl: "#" },
-  { title: "Automation Logic Prototype", role: "AI Engineer", description: "System-to-machine logic bridging experiments using n8n workflows and OpenAI function calling.", IconComponent: Cpu, previewUrl: "#" }
+  { 
+    title: "Wanderers Museum", 
+    role: "Curator", 
+    description: "A collection of different website artstyles that you can browse for free and check for inspiration for your website.", 
+    IconComponent: Library, 
+    previewUrl: "https://wanderers-museum.vercel.app/" 
+  },
+  { 
+    title: "ALTRA Precision Solutions", 
+    role: "Lead Developer", 
+    description: "The initial website of ALTRA Precision Solutions, a specialized IT solutions company.", 
+    IconComponent: ShieldCheck, 
+    previewUrl: "https://altra-precision-solutions.vercel.app/" 
+  },
+  { 
+    title: "ThriftShop 0013", 
+    role: "Developer", 
+    description: "A collection of random free utilities online for quick tasks and digital convenience.", 
+    IconComponent: Wind, 
+    previewUrl: "https://thriftshop-0013.vercel.app/" 
+  },
+  { 
+    title: "Coming Soon", 
+    role: "Innovator", 
+    description: "New project in development. Focused on bridging context and action through code.", 
+    IconComponent: CircleDashed, 
+    previewUrl: "#" 
+  },
+  { 
+    title: "Coming Soon", 
+    role: "Innovator", 
+    description: "Future project container. Currently in the conceptual and architectural phase.", 
+    IconComponent: Layout, 
+    previewUrl: "#" 
+  },
+  { 
+    title: "Coming Soon", 
+    role: "Innovator", 
+    description: "Future project container. Exploring new frontiers in AI and automation.", 
+    IconComponent: Sparkles, 
+    previewUrl: "#" 
+  }
 ];
 
 const SAMPLE_PROMPTS_LIST = [
@@ -388,8 +426,8 @@ You are my ultimate Writing Partner. Your purpose is to act as a strategist, res
 - **Calibrated Style:** (Brief description, e.g., "Based on the provided sample: direct, confident, and data-driven")
 - **Structural Framework:** (e.g., Problem-Solution-Benefit)
 - **Key Points & Research:**
-    1. Point A (Supported by [Source/Statistic from URL])
-    2. Point B
+    1. Point A (Supported by [Source/Statistic from URL])
+    2. Point B
 - **Tone:** (e.g., Formal, confident)
 \`\`\`
 
@@ -414,7 +452,7 @@ You are my ultimate Writing Partner. Your purpose is to act as a strategist, res
 **Part 3: The Impact**
 - **Chapter 5:** Community Building
 - **Chapter 6:** Conclusion & Future Vision
-\`\`\``
+\`\`\`map`
   },
   { title: "Conditional Logic Router", tag: "Logic Gate", content: "Evaluate the input for logical consistency. If [A] is present, initiate sub-routine [X]. Else, maintain default state." },
   {
@@ -896,7 +934,7 @@ function WritingSection({ onOpenPoetry, onOpenRandomThoughts, onOpenEssay }) {
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(true);
-  const [activeProject, setActiveProject] = useState(null);
+  const [activeProject, setActiveProject] = useState(null); // Now stores the project object
   const [isPoetryOpen, setIsPoetryOpen] = useState(false);
   const [isRandomThoughtsOpen, setIsRandomThoughtsOpen] = useState(false);
   const [isEssayOpen, setIsEssayOpen] = useState(false);
@@ -935,26 +973,41 @@ export default function App() {
                      <div className="flex gap-2 mr-4"><div className="w-3 h-3 rounded-full bg-[#ff5f56]" /><div className="w-3 h-3 rounded-full bg-[#ffbd2e]" /><div className="w-3 h-3 rounded-full bg-[#27c93f]" /></div>
                      <div className="bg-white dark:bg-slate-950 px-4 py-1.5 rounded-full border dark:border-white/5 flex items-center gap-2 max-w-md overflow-hidden text-slate-500 dark:text-slate-400">
                        <Globe size={14} />
-                       <span className="text-[10px] font-mono truncate">{activeProject}</span>
+                       <span className="text-[10px] font-mono truncate">{activeProject.previewUrl}</span>
                      </div>
                   </div>
                   <div className="flex items-center gap-3">
-                     <a href={activeProject} target="_blank" rel="noopener noreferrer" className="p-2 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg text-slate-500 transition-all"><ExternalLink size={20} /></a>
+                     {activeProject.previewUrl !== "#" && (
+                       <a href={activeProject.previewUrl} target="_blank" rel="noopener noreferrer" className="p-2 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg text-slate-500 transition-all"><ExternalLink size={20} /></a>
+                     )}
                      <button onClick={() => setActiveProject(null)} className="px-4 py-2 bg-slate-200 dark:bg-white/10 text-slate-900 dark:text-white rounded-xl text-xs font-black uppercase tracking-widest hover:bg-red-500 hover:text-white transition-all flex items-center gap-2">
                        <X size={16} /> Close
                      </button>
                   </div>
                 </div>
-                <div className="flex-1 bg-white flex flex-col items-center justify-center text-center p-8 relative overflow-hidden">
-                   <div className="absolute inset-0 bg-slate-50 opacity-50" style={{backgroundImage: 'radial-gradient(#cbd5e1 1px, transparent 1px)', backgroundSize: '20px 20px'}}></div>
-                   <div className="z-10 bg-white p-12 rounded-3xl shadow-xl border border-slate-100 max-w-lg">
-                      <div className="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6 text-amber-600">
-                        <AppWindow size={40} />
-                      </div>
-                      <h3 className="text-2xl font-black mb-2 text-slate-900">Live Preview Placeholder</h3>
-                      <p className="text-slate-500 mb-8">This frame would display the live project at <strong>{activeProject}</strong> once hosted.</p>
-                      <button onClick={() => setActiveProject(null)} className="px-8 py-3 bg-slate-900 text-white rounded-xl font-bold hover:bg-amber-500 transition-colors">Return to Portfolio</button>
-                   </div>
+                
+                {/* REPLACED PLACEHOLDER WITH IFRAME */}
+                <div className="flex-1 bg-white flex flex-col relative overflow-hidden">
+                   {activeProject.previewUrl === "#" ? (
+                     <div className="flex-1 flex flex-col items-center justify-center text-center p-8">
+                       <div className="absolute inset-0 bg-slate-50 opacity-50" style={{backgroundImage: 'radial-gradient(#cbd5e1 1px, transparent 1px)', backgroundSize: '20px 20px'}}></div>
+                       <div className="z-10 bg-white p-12 rounded-3xl shadow-xl border border-slate-100 max-w-lg">
+                          <div className="w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6 text-amber-600">
+                            <CircleDashed size={40} className="animate-spin-slow" />
+                          </div>
+                          <h3 className="text-2xl font-black mb-2 text-slate-900">Project in Development</h3>
+                          <p className="text-slate-500 mb-8">This project is currently under construction. Stay tuned for updates!</p>
+                          <button onClick={() => setActiveProject(null)} className="px-8 py-3 bg-slate-900 text-white rounded-xl font-bold hover:bg-amber-50 transition-colors">Return to Portfolio</button>
+                       </div>
+                     </div>
+                   ) : (
+                     <iframe 
+                       src={activeProject.previewUrl} 
+                       className="w-full h-full border-none" 
+                       title={activeProject.title}
+                       loading="lazy"
+                     />
+                   )}
                 </div>
               </div>
             </motion.div>
@@ -1460,13 +1513,13 @@ export default function App() {
                             Graduated
                          </span>
                          <h4 className="text-3xl md:text-4xl font-black text-slate-900 dark:text-white mb-2 tracking-tight">
-                            Bachelor of Science in Information Technology
+                           Bachelor of Science in Information Technology
                          </h4>
                          <p className="text-xl text-slate-600 dark:text-slate-400 font-bold mb-4">
-                            STI College of Legazpi
+                           STI College of Legazpi
                          </p>
                          <p className="text-lg text-slate-500 dark:text-slate-400 leading-relaxed max-w-2xl font-medium">
-                            A formal foundation in logic and systems. This technical background empowers me to treat AI as a modular system rather than a black box.
+                           A formal foundation in logic and systems. This technical background empowers me to treat AI as a modular system rather than a black box.
                          </p>
                       </div>
                    </div>
@@ -1523,7 +1576,7 @@ export default function App() {
             <div className="max-w-7xl mx-auto">
               <SectionHeading title="Selected Works" subtitle="Experiments in logic, design, and automation." badge="04 / Projects" number="04" />
               
-              <div className="grid md:grid-cols-2 gap-8">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {PROJECTS_LIST.map((project, index) => {
                   const Icon = project.IconComponent;
                   return (
@@ -1533,16 +1586,16 @@ export default function App() {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true }}
                       transition={{ delay: index * 0.1 }}
-                      className="group relative bg-slate-50 dark:bg-slate-900 rounded-[2.5rem] overflow-hidden border border-slate-200 dark:border-white/10 hover:border-amber-500/50 transition-all duration-500 cursor-pointer h-[400px] flex flex-col"
-                      onClick={() => setActiveProject(project.title)}
+                      className="group relative bg-slate-50 dark:bg-slate-900 rounded-[2.5rem] overflow-hidden border border-slate-200 dark:border-white/10 hover:border-amber-500/50 transition-all duration-500 cursor-pointer h-[360px] flex flex-col"
+                      onClick={() => setActiveProject(project)}
                     >
                       {/* Decorative Background */}
                       <div className="absolute inset-0 bg-gradient-to-br from-slate-100 to-white dark:from-slate-800 dark:to-slate-900 opacity-50 group-hover:scale-105 transition-transform duration-700"></div>
                       
-                      <div className="relative z-10 p-8 md:p-10 flex flex-col h-full">
+                      <div className="relative z-10 p-6 md:p-8 flex flex-col h-full">
                         <div className="flex justify-between items-start mb-auto">
-                          <div className="p-4 bg-white dark:bg-slate-950 rounded-2xl shadow-sm text-amber-600 dark:text-amber-500 group-hover:bg-amber-500 group-hover:text-white transition-colors duration-300">
-                            <Icon size={28} />
+                          <div className={`p-4 bg-white dark:bg-slate-950 rounded-2xl shadow-sm ${project.title === "Coming Soon" ? 'text-slate-400 animate-pulse' : 'text-amber-600 dark:text-amber-500 group-hover:bg-amber-500 group-hover:text-white'} transition-colors duration-300`}>
+                            <Icon size={24} />
                           </div>
                           <div className="px-4 py-2 rounded-full bg-white dark:bg-slate-950 border border-slate-100 dark:border-white/10 text-[10px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400">
                             {project.role}
@@ -1550,16 +1603,16 @@ export default function App() {
                         </div>
                         
                         <div>
-                          <h3 className="text-2xl md:text-3xl font-black mb-3 text-slate-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-500 transition-colors">
+                          <h3 className={`text-xl md:text-2xl font-black mb-3 text-slate-900 dark:text-white ${project.title === "Coming Soon" ? 'opacity-50' : 'group-hover:text-amber-600 dark:group-hover:text-amber-500'} transition-colors`}>
                             {project.title}
                           </h3>
-                          <p className="text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
+                          <p className={`text-sm text-slate-600 dark:text-slate-400 font-medium leading-relaxed ${project.title === "Coming Soon" ? 'opacity-40 italic' : ''}`}>
                             {project.description}
                           </p>
                         </div>
 
-                        <div className="mt-8 flex items-center gap-2 text-amber-600 dark:text-amber-500 font-black text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
-                          View Case Study <ArrowUpRight size={14} />
+                        <div className={`mt-6 flex items-center gap-2 text-amber-600 dark:text-amber-500 font-black text-[10px] uppercase tracking-widest transition-all duration-300 ${project.title === "Coming Soon" ? 'opacity-0' : 'opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0'}`}>
+                          View Project <ArrowUpRight size={14} />
                         </div>
                       </div>
                     </motion.div>
